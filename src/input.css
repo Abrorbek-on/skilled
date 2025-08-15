@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+
+.container-section2 > div{
+    @apply w-[350px] h-[322px] shadow-lg relative
+}
